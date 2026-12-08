@@ -3775,69 +3775,54 @@ woodhearth_base={{.1,.46,3},{.224,.556,3},{.309,.067,1},{.345,.666,3},{.376,.532
 wrothgar_base={{.194,.673,3},{.195,.772,4},{.198,.678,3},{.203,.789,2},{.203,.785,4},{.224,.798,4},{.225,.674,3},{.237,.779,4},{.238,.674,3},{.239,.667,3},{.244,.765,2},{.244,.818,4},{.249,.75,2},{.255,.826,4},{.262,.694,3},{.271,.669,3},{.28,.657,3},{.292,.686,3},{.306,.693,3},{.307,.67,3},{.318,.626,3},{.32,.654,3},{.321,.665,3},{.322,.6,3},{.322,.678,3},{.324,.641,3},{.326,.618,3},{.336,.679,2},{.337,.578,3},{.339,.644,2},{.339,.599,2},{.34,.734,4},{.341,.721,4},{.345,.747,4},{.346,.614,2},{.355,.568,3},{.356,.723,4},{.358,.631,2},{.361,.654,2},{.361,.849,1},{.367,.555,3},{.369,.652,2},{.373,.71,4},{.38,.559,3},{.384,.672,4},{.385,.547,3},{.386,.693,4},{.387,.515,3},{.39,.705,4},{.393,.522,3},{.394,.685,4},{.395,.542,3},{.403,.5,3},{.404,.549,2},{.407,.489,3},{.407,.552,2},{.407,.518,2},{.408,.729,1},{.414,.728,1},{.415,.498,3},{.418,.482,3},{.426,.75,1},{.428,.5,2},{.43,.523,2},{.431,.763,1},{.433,.752,1},{.442,.495,2},{.443,.771,1},{.444,.482,3},{.456,.791,1},{.457,.785,1},{.458,.781,1},{.46,.521,2},{.462,.787,1},{.464,.786,1},{.477,.443,3},{.482,.437,3},{.49,.436,3},{.49,.512,2},{.499,.424,3},{.499,.512,4},{.509,.407,3},{.522,.419,3},{.522,.391,3},{.526,.522,4},{.533,.43,4},{.533,.462,2},{.534,.419,3},{.535,.332,4},{.535,.364,4},{.536,.514,2},{.544,.373,4},{.545,.542,2},{.545,.555,2},{.547,.512,2},{.549,.4,3},{.551,.493,2},{.553,.412,4},{.556,.581,2},{.56,.391,4},{.563,.402,4},{.563,.417,4},{.564,.383,4},{.564,.383,4},{.568,.393,4},{.569,.424,4},{.572,.373,4},{.576,.638,2},{.584,.677,2},{.592,.655,2},{.598,.658,2},{.615,.656,2},{.618,.66,2},{.636,.662,2},{.644,.569,4},{.649,.547,4},{.651,.563,4},{.696,.685,2},{.714,.682,2},{.741,.355,2},{.754,.366,2},{.758,.306,2},{.76,.473,2},{.765,.487,2},{.765,.461,2},{.769,.415,2},{.77,.431,2},{.773,.393,2},{.781,.497,2},{.785,.499,2},{.79,.539,2},{.791,.504,2},{.791,.519,2},{.8,.565,2},{.804,.56,2},{.809,.555,2},{.819,.337,2},{.822,.342,2},{.827,.409,2},{.83,.559,2},{.834,.563,2},{.834,.411,2},{.835,.488,2},{.84,.564,2},{.849,.479,2},{.867,.539,2},{.869,.548,2},{.874,.47,2}}
 }
 local FishingZones={
-	[2]=471,--Glenumbra
-	[4]=472,--Stormhaven
-	[5]=473,--Rivenspire
-	[8]=4766,--Jerall
-	[9]=477,--Stonefalls
-	[10]=478,--Deshaan
-	[11]=486,--Malabal Tor
-	[14]=475,--Bangkorai
-	[15]=480,--Eastmarch
-	[16]=481,--Rift
-	[17]=474,--Alik'r Desert
-	[18]=485,--Greenshade
-	[19]=479,--Shadowfen
-	[38]=489,--Cyrodiil
-	[154]=490,--Coldhabour
-	[178]=483,--Auridon
-	[179]=487,--Reaper's March
-	[180]=484,--Grahtwood
-	[501]=916,--Carglorn
-	[109]=493,--Bleakrock
-	[305]=491,--Stros M'Kai
-	[306]=491,--Betnikh
-	[307]=492,--Khenarthi's Roost
+	[3]=471,--Glenumbra
+	[19]=472,--Stormhaven
+	[20]=473,--Rivenspire
+	[41]=477,--Stonefalls
+	[57]=478,--Deshaan
+	[58]=486,--Malabal Tor
+	[92]=475,--Bangkorai
+	[101]=480,--Eastmarch
+	[103]=481,--Rift
+	[104]=474,--Alik'r Desert
+	[108]=485,--Greenshade
+	[117]=479,--Shadowfen
+	[181]=489,--Cyrodiil
+	[255]=490,--Coldhabour
+	[381]=483,--Auridon
+	[382]=487,--Reaper's March
+	[383]=484,--Grahtwood
+	[888]=916,--Carglorn
+	[280]=493,--Bleakrock
+	[534]=491,--Stros M'Kai
+	[535]=491,--Betnikh
+	[537]=492,--Khenarthi's Roost
 	--DLC
-	[347]=1186,--Imperial City
-	[380]=1340,--Wrothgar
-	[443]=1351,--Hew's Bane
-	[449]=1431,--Gold Coast
-	[468]=1882,--Vvardenfell
-	[590]=2027,--Clockwork City
-	[591]=2027,--Clockwork City Brass Fortress
-	[617]=2191,--Summerset
-	[633]=2240,--Arteum
-	[408]=2295,--Murkmire
-	[682]=2412,--Northern Elsweyr
-	[721]=2566,--Southern Elsweyr
-	[744]=2655,--Greymoor: Western Skyrim
-	[745]=2655,--Greymoor: Blackreach: Greymoor Caverns
-	[784]=2861,--Markarth: The Reach
-	[785]=2861,--Markarth: Blackreach: Arkthzand Cavern
-	[835]=2981,--Blackwood
-	[858]=3144,--Deadlands
-	[884]=3269,--High Isle
-	[931]=3500,--Firesong
-	[960]=3636,--Necrom
-	[959]=3636,--Apocrypha
-	[982]=3948,--Gold Road U49
-	[983]=3948,--Gold Road U50
-	[1034]=4404,--West/East Solstice
-	
-	bleakrockvillage_base=493,
-	murkmire_base=2295,rootwhisper_base=2295,brightthroatvillage_base=2295,lilmothcity_base=2295,
-	imperialcity_base=1186,
-	wrothgar_base=1340,
-	hewsbane_base=1351,
-	goldcoast_base=1431,anvilcity_base=1431,kvatchcity_base=1431,
-	vvardenfell_base=1882,
-	clockwork_base=2027,brassfortress_base=2027,
-	summerset_base=2191,lillandrill_base=2191,
-	artaeum_base=2240,
-	blackreach_base=2655,
-	u28_blackreach_base=2861,
-	u38_apocrypha_base=3636,
+	[584]=1186,--Imperial City
+	[684]=1340,--Wrothgar
+	[816]=1351,--Hew's Bane
+	[823]=1431,--Gold Coast
+	[849]=1882,--Vvardenfell
+	[980]=2027,--Clockwork City
+	[981]=2027,--Clockwork City Brass Fortress
+	[1011]=2191,--Summerset
+	[1027]=2240,--Arteum
+	[726]=2295,--Murkmire
+	[1086]=2412,--Northern Elsweyr
+	[1133]=2566,--Southern Elsweyr
+	[1160]=2655,--Greymoor: Western Skyrim
+	[1161]=2655,--Greymoor: Blackreach: Greymoor Caverns
+	[1207]=2861,--Markarth: The Reach
+	[1208]=2861,--Markarth: Blackreach: Arkthzand Cavern
+	[1261]=2981,--Blackwood
+	[1286]=3144,--Deadlands
+	[1318]=3269,--High Isle
+	[1383]=3500,--Firesong
+	[1414]=3636,--Necrom
+	[1413]=3636,--Apocrypha
+	[1443]=3948,--Gold Road
+	[1502]=4404,--West/East Solstice
+	[36]=4766,--Jerall
 	u48_overland_base_west=4404,
 	u48_overland_base_east=4460,
 }
@@ -4137,7 +4122,7 @@ local CustomPins={	--Types
 local PinsAva={[1]=true,[2]=true,[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true,[21]=true}
 local PinsNirn={[1]=true,[2]=true,[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[9]=true,[10]=true,[11]=true,[12]=true,[13]=true,[14]=true,[15]=true,[16]=true,[17]=true,[18]=true,[19]=true,[20]=true,[22]=true,[23]=true,[24]=true,[25]=true,[27]=true,[28]=true,[29]=true,[30]=true,[31]=true,[32]=true,[33]=true,[34]=true}
 local PinsImperial={[3]=true,[5]=true,[7]=true,[8]=true,[17]=true,[26]=true}
-local PinsJerall={[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true}
+local PinsJerall={[3]=true,[7]=true,[8]=true,[17]=true}
 --	/script local name,_,_,icon=GetAchievementInfo(3295) StartChatInput(icon)
 --	/script StartChatInput(ZO_AchievementsContentsCategoriesScrollChildZO_IconHeader12Icon:GetTextureFileName())
 --	/script StartChatInput(GetCollectibleIcon(912))
@@ -4171,7 +4156,7 @@ end
 local function GetFishingAchievement(subzone)
 --	/script local AchName=GetAchievementCriterion(2295,7) StartChatInput(AchName)
 	if SavedVars.AllFish then return {[1]=true,[2]=true,[3]=true,[4]=true} end
-	local id=FishingZones[subzone] or FishingZones[GetCurrentMapZoneIndex()]
+	local id=FishingZones[subzone] or FishingZones[GetZoneId(GetCurrentMapZoneIndex())]
 	if id then
 		local total={Lake=0,Foul=0,River=0,Salt=0,Oily=0,Mystic=0,Running=0}
 		for i=1,GetAchievementNumCriteria(id) do
