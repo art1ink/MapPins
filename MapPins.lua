@@ -363,14 +363,6 @@ hallsofregulation_2_base={{.728,.402,2016,1}},
 }
 local BossesAchievements={[4472]=true,[4471]=true,[4272]=true,[4271]=true,[4265]=true,[4264]=true,[4262]=true,[4261]=true,[4260]=true,[4259]=true,[4258]=true,[4257]=true,[4003]=true,[4002]=true,[4001]=true,[4000]=true,[3959]=true,[3958]=true,[3957]=true,[3956]=true,[3955]=true,[3954]=true,[3660]=true,[3659]=true,[3658]=true,[3657]=true,[3625]=true,[3624]=true,[3623]=true,[3622]=true,[3621]=true,[3620]=true,[3548]=true,[3490]=true,[3489]=true,[3284]=true,[3283]=true,[3282]=true,[3281]=true,[3280]=true,[3279]=true,[3278]=true,[3277]=true,[3276]=true,[3275]=true,[3197]=true,[3136]=true,[3135]=true,[3076]=true,[2997]=true,[2996]=true,[2995]=true,[2994]=true,[2971]=true,[2853]=true,[2852]=true,[2718]=true,[2717]=true,[2715]=true,[2714]=true,[2644]=true,[2643]=true,[2642]=true,[2641]=true,[2640]=true,[2639]=true,[2558]=true,[2557]=true,[2445]=true,[2444]=true,[2443]=true,[2442]=true,[2441]=true,[2440]=true,[2401]=true,[2400]=true,[2399]=true,[2398]=true,[2397]=true,[2396]=true,[2287]=true,[2286]=true,[2182]=true,[2181]=true,[2096]=true,[2095]=true,[2017]=true,[2016]=true,[2007]=true,[1863]=true,[1862]=true,[1861]=true,[1860]=true,[1859]=true,[1858]=true,[1857]=true,[1856]=true,[1855]=true,[1854]=true,[1846]=true,[1691]=true,[1523]=true,[1427]=true,[1426]=true,[1425]=true,[1356]=true,[1355]=true,[1302]=true,[1301]=true,[1300]=true,[1299]=true,[1298]=true,[1297]=true,[1239]=true,[1238]=true,[1236]=true,[1235]=true,[1064]=true,[1063]=true,[1062]=true,[1061]=true,[1059]=true,[1058]=true,[1057]=true,[1056]=true,[1055]=true,[1054]=true,[1053]=true,[1052]=true,[1051]=true,[1050]=true,[1049]=true,[901]=true,[900]=true,[899]=true,[898]=true,[897]=true,[896]=true,[895]=true,[894]=true,[893]=true,[892]=true,[891]=true,[890]=true,[889]=true,[888]=true,[887]=true,[886]=true,[885]=true,[884]=true,[874]=true,[747]=true,[746]=true,[745]=true,[744]=true,[743]=true,[742]=true,[741]=true,[740]=true,[739]=true,[738]=true,[737]=true,[736]=true,[735]=true,[734]=true,[733]=true,[732]=true,[731]=true,[730]=true,[714]=true,[713]=true,[708]=true,[707]=true,[578]=true,[577]=true,[576]=true,[575]=true,[574]=true,[573]=true,[567]=true,[559]=true,[558]=true,[555]=true,[553]=true,[550]=true,[544]=true,[543]=true,[542]=true,[541]=true,[540]=true,[539]=true,[470]=true,[469]=true,[468]=true,[460]=true,[458]=true,[457]=true,[456]=true,[455]=true,[454]=true,[453]=true,[445]=true,[437]=true,[436]=true,[435]=true,[434]=true,[433]=true,[432]=true,[423]=true,[420]=true,[419]=true,[416]=true,[414]=true,[412]=true,[396]=true,[390]=true,[388]=true,[381]=true,[380]=true,[379]=true,[378]=true,[377]=true,[376]=true,[374]=true,[372]=true,[371]=true,[370]=true,[368]=true,[334]=true,[333]=true,[332]=true,[331]=true,[330]=true,[329]=true,[300]=true,[298]=true,[297]=true,[293]=true,[292]=true,[291]=true,[290]=true,[289]=true,[288]=true,[286]=true,[282]=true,[281]=true,[274]=true,[269]=true,[268]=true,[267]=true,[266]=true,[265]=true,[264]=true,[256]=true,[255]=true,[254]=true,[253]=true,[252]=true,[251]=true,[250]=true,[249]=true,[248]=true,[247]=true,[246]=true,[245]=true,[232]=true,[231]=true,[230]=true,[229]=true,[228]=true,[227]=true,[226]=true,[225]=true,[224]=true,[223]=true,[222]=true,[221]=true,[220]=true,[219]=true,[218]=true,[217]=true,[216]=true,[215]=true,[208]=true,[207]=true,[206]=true,[205]=true,[203]=true,[202]=true,}
 local SkyShards={
-u51_navaladventure_01_01={{.772,.442,4690,1,590}},--1
-u51_navaladventure_01_01={{.533,.218,4690,2,589}},--2
-u51_navaladventure_01_01={{.353,.491,4690,3,591}},--3
-u51_navaladventure_01_02={{.207,.455,4690,4,592}},--4
---5 594
-u51_navaladventure_01_03={{.563,.220,4690,6,593}},--6
---u51_navaladventure_01_04={{.382,.649,4690}},--7
---u51_navaladventure_01_01={{.514,.476,4690}},--8
 blackreach_base={
 {.767,.370,2687,16,469},
 {.084,.366,2687,18,471},
@@ -2652,6 +2644,8 @@ u49_avz_skitter_001={
 [1]={{.423,.536},{.496,.282},{.694,.687},{.400,.439},{.561,.768}}},
 u49_avz_sorrow_001={
 [1]={{.466,.413},{.314,.082}}},
+u51_jerallpass_base={
+[1]={{.650,.626},{.55,.354},{.529,.846},{.845,.437}}}, 
 u51_navaladventure_01_01={
 [1]={{.616,.396},{.464,.183},{.390,.359},{.435,.364},{.369,.254},{.413,.668},{.428,.252},{.513,.479}}},
 u51_navaladventure_01_02={
@@ -2894,6 +2888,10 @@ u32deadlandszone_base={
 [27]={{.874,.464,1},{.498,.666,1},{.545,.571,1},{.68,.417,1},{.771,.41,1},{.773,.339,1},{.681,.304,1},{.457,.556,1},{.326,.527,1},{.394,.515,1},{.29,.576,1},{.249,.725,1},{.35,.687,1},{.492,.593,1},{.568,.328,1},{.55,.444,1},{.193,.561,1},{.78,.254,1}},--Oblivon portals. Provided by art1ink
 [70]={{.812,.422,436}},--Ironclad Sarcoshroud
 },
+u51_navaladventure_01_01={[4690]={{.772,.442,1},{.533,.218,2},{.353,.491,3},{.514,.476,8}}},
+u51_navaladventure_01_02={[4690]={{.207,.455,4}}},
+u51_navaladventure_01_03={[4690]={{.670,.649,5},{.563,.220,6}}},
+u51_navaladventure_01_04={[4690]={{.382,.649,7}}},
 u48_overland_base={
 [27]={{.347,.440,6},{.428,.452,6},{.3,.52,6},{.34,.621,6},{.34,.709,6},{.322,.479,6},{.33,.681,6},{.364,.67,6},{.387,.715,6},{.385,.621,6},{.409,.428,6},{.417,.626,6},{.334,.455,6},{.417,.756,6},{.458,.536,6},{.478,.548,6},{.489,.571,6},{.509,.536,6},{.557,.666,6}},
 [4432]={{.293,.511},{.353,.713},{.361,.544},{.366,.473},{.367,.619},{.481,.435},{.484,.543},{.507,.575},{.510,.646}},--Wanderers of Western Solstice
@@ -3756,7 +3754,7 @@ u48_overland_base_west={
 {.285,.48,1},{.289,.484,1},{.295,.48,1},{.385,.453,1},{.444,.713,1},{.451,.522,1},{.452,.694,1},{.456,.692,1},{.456,.7,1},{.456,.524,1},{.475,.531,1},{.476,.53,1},{.501,.527,1},
 {.256,.676,3},{.26,.46,3},{.265,.465,3},{.268,.529,3},{.27,.656,3},{.272,.707,3},{.273,.446,3},{.276,.489,3},{.281,.505,3},{.282,.554,3},{.284,.512,3},{.286,.62,3},{.291,.713,3},{.292,.644,3},{.298,.439,3},{.298,.574,3},{.309,.732,3},{.311,.598,3},{.322,.637,3},{.324,.443,3},{.331,.66,3},{.337,.389,3},{.344,.761,3},{.347,.632,3},{.351,.658,3},{.375,.626,3},{.378,.654,3},{.379,.415,3},{.383,.639,3},{.384,.764,3},{.394,.384,3},{.403,.416,3},{.414,.771,3},{.42,.367,3},{.432,.746,3},{.433,.432,3},{.435,.385,3},{.436,.491,3},{.437,.773,3},{.462,.766,3},{.473,.41,3},{.48,.468,3},{.502,.766,3},{.528,.759,3},{.544,.762,3},{.552,.727,3},{.57,.76,3},{.58,.721,3},{.599,.733,3},
 {.393,.617,4},{.397,.598,4},{.398,.714,4},{.401,.561,4},{.406,.573,4},{.407,.619,4},{.408,.586,4},{.418,.614,4},{.43,.582,4},{.436,.565,4},{.436,.558,4},{.438,.545,4},{.438,.575,4},{.442,.535,4},{.444,.563,4},{.448,.568,4},{.454,.54,4},{.456,.594,4},{.464,.545,4},{.477,.594,4},{.479,.571,4},{.491,.592,4},{.506,.556,4},{.507,.567,4},{.509,.634,4},{.512,.599,4},{.517,.603,4},{.522,.622,4},{.545,.532,4},{.579,.615,4}},
-u51_jerallpass_base={{.303,.373,2},{.317,.396,2},{.343,.389,2},{.366,.401,2},{.355,.354,1},{.357,.334,1},{.538,.368,4},{.626,.52,2},{.66,.552,4},{.688,.472,1},{.722,.457,1},{.688,.472,1},{.756,.47,1},{.79,.521,2},{.837,.521,2},{.728,.562,2},{.497,.337,4},{.416,.442,4},{.394,.432,4},{.544,.631,2},{.457,.683,2},{.447,.647,4},{.426,.621,4},{.208,.338,4},{.203,.308,4},{.385,.615,4},{.529,.695,2},},
+u51_jerallpass_base={{.303,.373,2},{.317,.396,2},{.343,.389,2},{.366,.401,2},{.355,.354,1},{.357,.334,1},{.538,.368,4},{.626,.52,2},{.66,.552,4},{.688,.472,1},{.722,.457,1},{.688,.472,1},{.756,.47,1},{.79,.521,2},{.837,.521,2},{.728,.562,2},{.497,.337,4},{.416,.442,4},{.394,.432,4},{.544,.631,2},{.457,.683,2},{.447,.647,4},{.426,.621,4},{.208,.338,4},{.203,.308,4},{.385,.615,4},{.529,.695,2},{.394,.585,4},{.4,.545,4},{.484,.373,4},{.561,.663,4},{.634,.601,4},{.668,.588,4},{.409,.489,2},{.476,.714,2},{.508,.617,2},{.58,.385,2},{.617,.494,2},{.628,.435,2},},
 velynharbor_base={{.226,.616,3},{.247,.687,3},{.266,.38,3},{.284,.789,3},{.429,.237,3},{.482,.145,1},{.505,.543,3},{.511,.366,3},{.555,.288,1},{.646,.097,1},{.733,.238,3},{.804,.191,3}},
 villageofthelost_base={{.199,.467,1},{.213,.528,1},{.355,.275,1},{.388,.764,1},{.42,.635,1},{.453,.472,1},{.771,.396,1}},
 vulkhelguard_base={{.356,.714,3},{.363,.704,3},{.497,.705,3},{.572,.646,3},{.671,.623,3},{.784,.771,3},{.838,.732,3}},
@@ -4011,7 +4009,7 @@ local PortalsNames={
 [5]=Loc("Lava_Lashers"),
 [6]=Loc("Soul_Reaper")
 }
-local FILTER_COUNT=33 --Amount of filters
+local FILTER_COUNT=34 --Amount of filters
 local CustomPins={	--Types
 	[1]={name="pinType_Delve_bosses",done=false,id={},pin={},maxDistance=0.05,level=30,texture="/esoui/art/icons/poi/poi_groupboss_incomplete.dds",k=1.25},--tint=ZO_ColorDef:New(1,1,1,1),
 	[2]={name="pinType_Delve_bosses_done",done=true,id={},pin={},maxDistance=0.05,level=30,texture="/esoui/art/icons/poi/poi_groupboss_complete.dds",k=1.25},
@@ -4132,11 +4130,14 @@ local CustomPins={	--Types
 		[4457]={name="pinType_The_Legend_of_Atlorn_the_Lost",done=false,ach=true,maxDistance=0.05,level=101,texture="/esoui/art/icons/u48_zone_flavor3.dds",k=1},
 		},
 	[33]={name="pinType_Dynamic_Encounters",id={},pin={},maxDistance=0.05,level=100,texture="/esoui/art/icons/mapkey/mapkey_dynamic_world_event.dds",k=1.2},
+	[34]={section=true,name="pinType_Seasons",id={},pin={},texture="/esoui/art/treeicons/tutorial_idexicon_goldroad_up.dds",		
+		[4690]={name="pinType_Wave_Tossed_Missives",done=false,ach=true,maxDistance=0.05,level=101,texture="/esoui/art/icons/achievement_su_flavor_01.dds",k=1},
+		},
 	}
-local PinsAva={[1]=true,[2]=true,[3]=true,[4]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true,[21]=true}
-local PinsNirn={[1]=true,[2]=true,[3]=true,[4]=true,[5]=true,[6]=true,[7]=true,[8]=true,[9]=true,[10]=true,[11]=true,[12]=true,[13]=true,[14]=true,[15]=true,[16]=true,[17]=true,[18]=true,[19]=true,[20]=true,[22]=true,[23]=true,[24]=true,[25]=true,[27]=true,[28]=true,[29]=true,[30]=true,[31]=true,[32]=true,[33]=true}
+local PinsAva={[1]=true,[2]=true,[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true,[21]=true}
+local PinsNirn={[1]=true,[2]=true,[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[9]=true,[10]=true,[11]=true,[12]=true,[13]=true,[14]=true,[15]=true,[16]=true,[17]=true,[18]=true,[19]=true,[20]=true,[22]=true,[23]=true,[24]=true,[25]=true,[27]=true,[28]=true,[29]=true,[30]=true,[31]=true,[32]=true,[33]=true,[34]=true}
 local PinsImperial={[3]=true,[5]=true,[7]=true,[8]=true,[17]=true,[26]=true}
-local PinsJerall={[3]=true,[4]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true}
+local PinsJerall={[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true}
 --	/script local name,_,_,icon=GetAchievementInfo(3295) StartChatInput(icon)
 --	/script StartChatInput(ZO_AchievementsContentsCategoriesScrollChildZO_IconHeader12Icon:GetTextureFileName())
 --	/script StartChatInput(GetCollectibleIcon(912))
@@ -4528,7 +4529,7 @@ local function MapPinAddCallback(i)
 						local Completed=GetSkyshardDiscoveryStatus(skyshardId)
 						if (Completed==2)==CustomPins[i].done then
 							local normalizedX,normalizedY,inMap=GetNormalizedPositionForSkyshardId(skyshardId)
-							if inMap and normalizedX > 0 and normalizedX < 1 and normalizedY > 0 and normalizedY < 1 then
+							if inMap then
 								PinManager:CreatePin(_G[CustomPins[i].name],{i,AchievementId,criterionIndex,skyshardId},normalizedX,normalizedY)
 							end
 						end
@@ -5174,31 +5175,23 @@ local PinTooltipCreator={
 	creator=function(pin)
 		local _, pinTag=pin:GetPinTypeAndTag()
 		local name,desc,desc1,icon
-		if pinTag[1]==15 then
-			icon=CustomPins[15].texture
-			name=Loc("Time_Rifts")
-		elseif (pinTag[1]==1 or pinTag[1]==2) and pinTag[4] then
-			name,desc,_,icon=GetAchievementInfo(pinTag[2])
-			desc1="  Set items:"
-			for _,id in pairs(pinTag[4]) do
-				desc1=desc1..("\n|H1:item:%d:359:50:0:0:0:0:0:0:0:0:0:0:0:0:1:0:0:0:10000:0|h|h"):format(id)
-			end
-		elseif pinTag[1]==873 then	--Lightbringer
-			icon=CustomPins[873].texture
-			name=GetString(SI_JOURNAL_MENU_ACHIEVEMENTS) or "Achievements"
-			desc=zo_strformat("|t24:24:<<4>>|t <<1>>\n", GetAchievementInfo(873))--Lightbringer
-			..zo_strformat("|t24:24:<<4>>|t <<1>>\n", GetAchievementInfo(871))--Give to Poor
-			..zo_strformat("|t24:24:<<4>>|t <<1>>", GetAchievementInfo(869))--Crime Pays
-		-- Handles Portals, Dynamic Encounters and Imperial Pins
-		elseif pinTag[1]==27 or pinTag[1]==33 or pinTag[1]==70 or pinTag[1]==74 or pinTag[1]==76 then
-			icon=CustomPins[ pinTag[1] ].texture
-			name=pinTag.name
-		elseif pinTag[1]<=4 then	-- Tooltip for Bosses & Skyshards
+		if pinTag[1]==1 or pinTag[1]==2 then -- Bosses
 			name,desc,_,icon=GetAchievementInfo(pinTag[2])
 			if pinTag[3] then desc=GetAchievementCriterion(pinTag[2], pinTag[3]) end
-		elseif pinTag[1]>FILTER_COUNT then	--Main tooltip for achievements
-			name,desc,_,icon=GetAchievementInfo(pinTag[1])
-			if pinTag[2] then desc=GetAchievementCriterion(pinTag[1], pinTag[2]) pinTag[3]=pinTag[2] end
+			if pinTag[4] then
+				name,desc,_,icon=GetAchievementInfo(pinTag[2])
+				desc1="  Set items:"
+				for _,id in pairs(pinTag[4]) do
+					desc1=desc1..("\n|H1:item:%d:359:50:0:0:0:0:0:0:0:0:0:0:0:0:1:0:0:0:10000:0|h|h"):format(id)
+				end
+			end
+		elseif pinTag[1]==3 or pinTag[1]==4 then -- Skyshards
+			name,desc,_,icon=GetAchievementInfo(pinTag[2])
+			if pinTag[3] then desc=GetAchievementCriterion(pinTag[2], pinTag[3]) end
+			if pinTag[4] then 
+				local hint=GetSkyshardHint(pinTag[4]) 
+				if hint and hint ~=desc then desc=hint end			
+			end		
 		elseif pinTag[1]==5 then
 			name, icon, _=GetLoreBookInfo(1, pinTag[2], pinTag[3])
 		elseif pinTag[1]==6 then
@@ -5209,9 +5202,26 @@ local PinTooltipCreator={
 			icon=pinTag.texture
 			name=pinTag.name
 			desc=pinTag.desc
+		elseif pinTag[1]==15 then
+			icon=CustomPins[15].texture
+			name=Loc("Time_Rifts")
 		elseif pinTag[1]==21 then
 			icon=CustomPins[21].texture
 			name=Loc("Volendrung").." spawn location"
+		-- Handles Portals, Dynamic Encounters and Imperial Pins
+		elseif pinTag[1]==27 or pinTag[1]==33 or pinTag[1]==70 or pinTag[1]==74 or pinTag[1]==76 then
+			icon=CustomPins[ pinTag[1] ].texture
+			name=pinTag.name
+		elseif pinTag[1]==873 then	--Lightbringer
+			icon=CustomPins[873].texture
+			name=GetString(SI_JOURNAL_MENU_ACHIEVEMENTS) or "Achievements"
+			desc=zo_strformat("|t24:24:<<4>>|t <<1>>\n", GetAchievementInfo(873))--Lightbringer
+			..zo_strformat("|t24:24:<<4>>|t <<1>>\n", GetAchievementInfo(871))--Give to Poor
+			..zo_strformat("|t24:24:<<4>>|t <<1>>", GetAchievementInfo(869))--Crime Pays		
+		elseif pinTag[1]>FILTER_COUNT then	--Main tooltip for achievements
+			name,desc,_,icon=GetAchievementInfo(pinTag[1])
+			if pinTag[2] then desc=GetAchievementCriterion(pinTag[1], pinTag[2]) pinTag[3]=pinTag[2] end
+
 		end
 		name=(pinTag[3] and "["..pinTag[3].."] " or "")..name
 		if IsInGamepadPreferredMode() then
